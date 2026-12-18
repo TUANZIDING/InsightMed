@@ -1,0 +1,5 @@
+{
+  "name":"insightmed-097",
+  "interface":{"displayName":"研见 · 本地插件 0.9.7"},
+  "plugins":[{"name":"insightmed","source":{"source":"local","path":"./plugins/insightmed"},"policy":{"installation":"AVAILABLE","authentication":"ON_INSTALL"},"category":"Research"}]
+}

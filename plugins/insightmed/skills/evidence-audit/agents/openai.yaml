@@ -1,0 +1,6 @@
+interface:
+  display_name: "研见 · 逐条证据审计"
+  short_description: "核对主张与原文的对应关系、撤回状态、独立样本和适用边界。"
+  default_prompt: "请用 $evidence-audit 逐条审查我指定材料的证据与主张。"
+policy:
+  allow_implicit_invocation: false

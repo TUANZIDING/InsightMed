@@ -1,0 +1,56 @@
+[
+  {
+    "id": "C1",
+    "text": "模拟条件下读出甲升高",
+    "axes": {
+      "population": "模拟群体",
+      "donor": "来源甲",
+      "recipient": "受体乙",
+      "intervention": "处理甲",
+      "comparison": "共同基线",
+      "endpoint": "读出甲",
+      "time": "观察期",
+      "design": "模拟设计",
+      "experimentalUnit": "批次"
+    },
+    "direction": "up",
+    "requires": []
+  },
+  {
+    "id": "C2",
+    "text": "模拟另一条件下读出甲升高",
+    "axes": {
+      "population": "模拟群体",
+      "donor": "来源甲",
+      "recipient": "受体丙",
+      "intervention": "处理甲",
+      "comparison": "共同基线",
+      "endpoint": "读出甲",
+      "time": "观察期",
+      "design": "模拟设计",
+      "experimentalUnit": "批次"
+    },
+    "direction": "up",
+    "requires": []
+  },
+  {
+    "id": "H",
+    "text": "模拟条件差异由该路径介导",
+    "axes": {
+      "population": "模拟群体",
+      "donor": "来源甲",
+      "recipient": "受体乙",
+      "intervention": "处理甲",
+      "comparison": "共同基线",
+      "endpoint": "路径贡献",
+      "time": "观察期",
+      "design": "模拟设计",
+      "experimentalUnit": "批次"
+    },
+    "direction": "other",
+    "requires": [
+      "C1",
+      "C2"
+    ]
+  }
+]

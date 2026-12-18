@@ -1,0 +1,6 @@
+interface:
+  display_name: "研见 · 多视角讨论"
+  short_description: "对多个构想进行结构化 AI 质疑与修订，分开证据、推断与待核实项。"
+  default_prompt: "请用 $idea-debate 完成多视角讨论，标注依据、限制和下一步。"
+policy:
+  allow_implicit_invocation: false

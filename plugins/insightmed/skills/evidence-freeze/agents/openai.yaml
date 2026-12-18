@@ -1,0 +1,6 @@
+interface:
+  display_name: "研见 · 证据独立提取与冻结"
+  short_description: "只从授权原文采集局部观察，建立先于主张的可检查版本，保留输入范围与判断依据。"
+  default_prompt: "请用 $evidence-freeze 完成证据独立提取与冻结，说明限制。"
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,25 @@
+{
+  "name": "insightmed",
+  "version": "0.9.7",
+  "description": "研见 · 从医学证据提炼洞察，审查创新性与竞争假设，形成可复核研究蓝图。",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "InsightMed · 研见 0.9.7",
+    "shortDescription": "医学科研洞察、反证与方案设计",
+    "longDescription": "总入口和十九项技能。分离原课题比较与自由探索，核对医学术语、统计依据和样本独立性，生成可回溯的证据关系图。",
+    "category": "Research",
+    "capabilities": [
+      "Read"
+    ],
+    "brandColor": "#056B63",
+    "defaultPrompt": [
+      "请用研见分阶段提取并冻结我指定的文献观察。",
+      "请使用研见双轨模式，核对原始比较是否被保留，分开报告探索分支及证据缺口。"
+    ]
+  },
+  "homepage": "https://github.com/TUANZIDING/InsightMed",
+  "repository": "https://github.com/TUANZIDING/InsightMed",
+  "author": {
+    "name": "TUANZIDING"
+  }
+}

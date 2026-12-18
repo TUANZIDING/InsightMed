@@ -1,0 +1,156 @@
+{
+  "version": "0.9.7",
+  "snapshot": "synthetic-only",
+  "policy": {
+    "mode": "local",
+    "authorization": null,
+    "allowed": []
+  },
+  "searches": [],
+  "sources": [
+    {
+      "id": "S1",
+      "publication": "test-A",
+      "study": "模拟共同研究",
+      "unit": "G1",
+      "basis": "模拟资料明确同一批样本",
+      "date": "2025-01-01",
+      "kind": "study",
+      "locator": "模拟摘要结果段",
+      "depth": "abstract",
+      "state": "active",
+      "excerpt": "合成夹具 测试方向甲"
+    },
+    {
+      "id": "S2",
+      "publication": "test-B",
+      "study": "模拟共同研究",
+      "unit": "G1",
+      "basis": "模拟资料明确同一批样本",
+      "date": "2025-01-01",
+      "kind": "study",
+      "locator": "模拟摘要结果段",
+      "depth": "abstract",
+      "state": "active",
+      "excerpt": "合成夹具 测试方向甲"
+    },
+    {
+      "id": "S3",
+      "publication": "test-C",
+      "study": null,
+      "unit": null,
+      "basis": null,
+      "date": "2025-01-01",
+      "kind": "study",
+      "locator": "模拟摘要结果段",
+      "depth": "abstract",
+      "state": "active",
+      "excerpt": "合成夹具 测试方向乙"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "合成测试甲方向",
+      "status": "observation",
+      "links": [
+        {
+          "source": "S1",
+          "role": "support",
+          "state": "active",
+          "scope": "direct",
+          "anchor": "模拟结果段",
+          "used": "abstract",
+          "quote": "测试方向甲",
+          "verdict": "match",
+          "rationale": "仅测试程序，模拟对应方向",
+          "review": {
+            "claim": "合成测试甲方向",
+            "publication": "test-A",
+            "role": "support",
+            "target": {
+              "donor": "模拟来源",
+              "recipient": "模拟受体",
+              "comparison": "模拟组间比较",
+              "endpoint": "模拟终点",
+              "time": "模拟时点",
+              "direction": "测试方向甲"
+            },
+            "observed": {
+              "donor": "模拟来源",
+              "recipient": "模拟受体",
+              "comparison": "模拟组间比较",
+              "endpoint": "模拟终点",
+              "time": "模拟时点",
+              "direction": "测试方向甲"
+            }
+          }
+        },
+        {
+          "source": "S2",
+          "role": "support",
+          "state": "active",
+          "scope": "direct",
+          "anchor": "模拟结果段",
+          "used": "abstract",
+          "quote": "测试方向甲",
+          "verdict": "match",
+          "rationale": "仅测试程序，模拟对应方向",
+          "review": {
+            "claim": "合成测试甲方向",
+            "publication": "test-B",
+            "role": "support",
+            "target": {
+              "donor": "模拟来源",
+              "recipient": "模拟受体",
+              "comparison": "模拟组间比较",
+              "endpoint": "模拟终点",
+              "time": "模拟时点",
+              "direction": "测试方向甲"
+            },
+            "observed": {
+              "donor": "模拟来源",
+              "recipient": "模拟受体",
+              "comparison": "模拟组间比较",
+              "endpoint": "模拟终点",
+              "time": "模拟时点",
+              "direction": "测试方向甲"
+            }
+          }
+        },
+        {
+          "source": "S3",
+          "role": "oppose",
+          "state": "active",
+          "scope": "direct",
+          "anchor": "模拟结果段",
+          "used": "abstract",
+          "quote": "测试方向乙",
+          "verdict": "match",
+          "rationale": "仅测试程序，模拟对应方向",
+          "review": {
+            "claim": "合成测试甲方向",
+            "publication": "test-C",
+            "role": "oppose",
+            "target": {
+              "donor": "模拟来源",
+              "recipient": "模拟受体",
+              "comparison": "模拟组间比较",
+              "endpoint": "模拟终点",
+              "time": "模拟时点",
+              "direction": "测试方向乙"
+            },
+            "observed": {
+              "donor": "模拟来源",
+              "recipient": "模拟受体",
+              "comparison": "模拟组间比较",
+              "endpoint": "模拟终点",
+              "time": "模拟时点",
+              "direction": "测试方向乙"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+[
+  {
+    "id": "1-31715818",
+    "label": "NEI",
+    "rationales": []
+  },
+  {
+    "id": "49-5953485",
+    "label": "SUPPORT",
+    "rationales": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ]
+  },
+  {
+    "id": "133-38485364",
+    "label": "NEI",
+    "rationales": []
+  },
+  {
+    "id": "232-10536636",
+    "label": "NEI",
+    "rationales": []
+  },
+  {
+    "id": "238-2251426",
+    "label": "NEI",
+    "rationales": []
+  },
+  {
+    "id": "248-1568684",
+    "label": "SUPPORT",
+    "rationales": [
+      [
+        1,
+        3
+      ],
+      [
+        4
+      ]
+    ]
+  },
+  {
+    "id": "249-1568684",
+    "label": "CONTRADICT",
+    "rationales": [
+      [
+        1,
+        3
+      ],
+      [
+        4
+      ]
+    ]
+  },
+  {
+    "id": "298-39381118",
+    "label": "SUPPORT",
+    "rationales": [
+      [
+        0
+      ]
+    ]
+  }
+]

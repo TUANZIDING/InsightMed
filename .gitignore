@@ -1,0 +1,9 @@
+.DS_Store
+.env*
+*.zip
+*.pyc
+__pycache__/
+.venv/
+本地评测/
+private/
+*.sqlite*
